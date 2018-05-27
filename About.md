@@ -1,11 +1,11 @@
-iPURGE
+# iPURGE
 This program automatically purges(or deletes) data in a database.The purge is done based on how old the data is. Retention of data is based on conditions applied to last updated date or the last modified data field/column in given table. When a row in a table meets the condition then it is selected for deletion. After that other rules are applied before it is finally deleted from the table.
 
-To apply the condition set the propertyALL.TAB.FIELD; for example ALL.TAB.FIELD=updt_timestmp means all the table has an updt_timestmp and
+* To apply the condition set the propertyALL.TAB.FIELD; for example ALL.TAB.FIELD=updt_timestmp means all the table has an updt_timestmp and
 ALL.TAB.FIELD.VALUE=2018-04-22
 ALL.TAB.FIELD.VALUE.FORMAT=yyyy-MM-dd
 ALL.TAB.FIELD.COMP.OPR=<=` and all rows with update_timestmp <=2018-04-22 are ready to be deleted.
-To skip table/s starting w/ or ending w/ or containing ketword can be implemented using the following properties in the property file
+* To skip table/s starting w/ or ending w/ or containing ketword can be implemented using the following properties in the property file
 ALL.TAB.EXCLUDE.BEGIN.WITH=DIM
 ALL.TAB.EXCLUDE.ENDS.WITH=_LU
 ALL.TAB.EXCLUDE.CONTAINS=
