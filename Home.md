@@ -1,4 +1,4 @@
 Welcome to the purge wiki!
 
-About 
+[About](https://github.com/gajoseph/purge/wiki/About)
 ***
